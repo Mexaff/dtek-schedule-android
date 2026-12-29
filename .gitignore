@@ -1,0 +1,14 @@
+# ключ підпису, адреса сервера, Firebase
+keystore/
+keystore.properties
+*.jks
+*.keystore
+local.properties
+google-services.json
+# збирання
+.gradle/
+.kotlin/
+build/
+/res/
+*.apk
+.idea/
